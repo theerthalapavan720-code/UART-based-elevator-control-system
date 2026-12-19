@@ -22,9 +22,7 @@ With Icarus Verilog installed, run from this folder
 
 ```sh
 iverilog -g2012 -s tb_smart_scheduler -o simulation *.v
-## Block Diagram
 
-![Block Diagram](block_diagram.png)
 
 
 
