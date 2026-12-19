@@ -22,6 +22,22 @@ With Icarus Verilog installed, run from this folder
 
 ```sh
 iverilog -g2012 -s tb_smart_scheduler -o simulation *.v
+## Block Diagram
+
+```mermaid
+flowchart TD
+    A[UART Input] --> B[UART RX]
+    B --> C[Command Decoder]
+    C --> D[Pending Scheduler]
+    D --> E[Elevator FSM]
+    E --> D
+    E --> F[Display Decoder]
+    F --> G[7-Segment Display]
+    E --> H[Status Sender]
+    H --> I[UART TX]
+    I --> J[UART Output]
+```
+
 vvp simulation
 ```
 
