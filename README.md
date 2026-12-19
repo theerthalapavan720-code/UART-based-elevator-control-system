@@ -24,7 +24,8 @@ With Icarus Verilog installed, run from this folder
 iverilog -g2012 -s tb_smart_scheduler -o simulation *.v
 ## Block Diagram
 
-<img width="1400" height="1000" alt="image" src="https://github.com/user-attachments/assets/5df4ec0b-b819-4af4-a2e7-7aa1ccd25182" />
+![Block Diagram](block_diagram.png)
+
 
 
 vvp simulation
